@@ -1,0 +1,5 @@
+#py -m pip install -r requirements.txt
+
+ezdxf
+numpy
+matplotlib
